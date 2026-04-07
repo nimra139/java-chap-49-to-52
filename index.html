@@ -1,0 +1,64 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <h2>Signup Form</h2>
+
+    <form onsubmit="showData(); return false;">
+        <label>Name:</label>
+        <input type="text" id="name"><br><br>
+
+        <label>Email:</label>
+        <input type="email" id="email"><br><br>
+
+        <label>Password:</label>
+        <input type="password" id="password"><br><br>
+
+        <button type="submit">Submit</button>
+    </form>
+
+    <h3>Submitted Data:</h3>
+    <p id="result"></p>
+
+
+<h2>Product Details</h2>
+
+<p id="shortText">
+    This is a mobile phone with good camera...
+</p>
+
+<p id="fullText" style="display:none;">
+    This is a mobile phone with good camera, long battery timing, fast processor, 128GB storage and attractive design.
+</p>
+
+<button onclick="showMore()">Read More</button>
+
+<h2>Student Form</h2>
+
+<p>Name: <input type="text" id="name"><br><br></p>
+<p>Age: <input type="text" id="age"><br><br></p>
+<p>Course: <input type="text" id="course"><br><br></p>
+
+<button onclick="addStudent()">Add Student</button>
+
+<br><br>
+
+<table border="1" id="studentTable">
+    <tr>
+        <th>Name</th>
+        <th>Age</th>
+        <th>Course</th>
+        <th>Action</th>
+    </tr>
+</table>
+
+
+
+    </form>
+    <script src="script.js"></script>
+</body>
+</html>
